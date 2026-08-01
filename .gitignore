@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+frontend/dist/
+.DS_Store
+*.log
+
+# 个人持仓与历史数据（本地沉淀，不上传）
+data/*.json
